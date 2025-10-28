@@ -1,0 +1,394 @@
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #000000;
+  }
+  
+  header {
+    background-color: #222022;
+    color: rgb(250, 245, 250);
+    text-align: center;
+    padding: 50px 0;
+  }
+  
+  h1,
+  h2 {
+    margin-bottom: 20px;
+  }
+  
+  section {
+    padding: 50px;
+    margin: 20px;
+    background-color: #696666;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(242, 240, 242, 0.1);
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222022;
+    color: white;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #ffffff;
+  }
+  
+  a:hover {
+    color: #555;
+  }
+  
+  /* Seções para cada elemento */
+  #svg-animation {
+    margin-top: 60px;
+    /* Para dar espaço abaixo da navegação fixa */
+  }
+  
+  /* Estilização Menu de Navegação */
+  .main-menu {
+    background-color: #953d3d;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 0;
+  }
+  
+  .main-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .main-menu>ul>li {
+    position: relative;
+    margin: 0 15px;
+  }
+    
+  .main-menu a {
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: all 0.3s ease;
+  }
+  
+  .main-menu>ul>li>a {
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .main-menu a:hover {
+    background-color: #b64a4a;
+    color: #1f201a;
+  }
+  
+  .main-menu a:active {
+    background-color: #000000;
+    color: #ffffff;
+  }
+  
+  .main-menu a:visited {
+    color: #191919;
+  }
+  
+  .submenu {
+    display: none;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    background-color: #3f3941;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(255, 252, 252, 0.2);
+    z-index: 1;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s, transform 0.3s;
+  }
+  
+  .main-menu li:hover>.submenu {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .submenu li {
+    width: 100px;
+  }
+  
+  .submenu a {
+    padding: 12px 20px;
+    font-size: 0.9em;
+  }
+  
+  .submenu a:hover {
+    background-color: #b64a4a;
+  }
+  
+  .main-menu>ul>li>a:after {
+    content: '\25BC';
+    font-size: 0.7em;
+    margin-left: 5px;
+    transition: transform 0.3s;
+  }
+  
+  .main-menu>ul>li:hover>a:after {
+    transform: rotate(-180deg);
+  }
+  
+  .main-menu .active>a {
+    background-color: #2b2a2a;
+    color: #ffff;
+  }
+  
+  /* estilização carousel */
+  
+  /* Estilos para o accordion */
+    #acordion1 {
+        background-color: #b64a4a;
+    }
+    .basic-accordion {
+        display: block;
+        width: auto;
+        margin: 10px 0;
+    }
+    .basic-accordion p {
+        padding-left: 10px;
+    }
+    .basic-accordion summary {
+        display: flex;
+        background: radial-gradient(circle, rgb(62, 60, 58) 0%, rgb(107, 45, 45) 100%);
+        color: #fff;
+        border-radius: 8px;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: 700;
+        justify-content: flex-start;
+        align-items: center;
+      }
+    .basic-accordion summary::before {
+        content: "+";
+        font-size: 20px;
+        font-weight: bold;
+        margin: 0 5px;
+        width: 20px;
+        text-align: center;
+    }
+    .basic-accordion[open] > summary:before {
+        content: "-";
+    }
+
+       /*--------Accordion meu-------*/
+       .acc-kontainer {
+         width: 100%;
+         margin: auto;
+       }
+       .acc-kontainer .acc-body {
+         width: 98%;
+         width: calc(100% - 20px);
+         margin: 0 auto;
+         height: 0;
+         color: rgba(134, 38, 38, 0);;
+         background-color: rgba(255, 255, 255, 0.2);
+         line-height: 28px;
+         padding: 0 20px;
+         box-sizing: border-box;
+         transition: 0.5s;
+       }
+       
+       .acc-kontainer label {
+         cursor: pointer;
+         background-color: rgb(185, 67, 67);
+         border-bottom: 1px solid rgba(185, 67, 67);
+         display: block;
+         padding: 15px;
+         width: 100%;
+         color: #000000;
+         font-weight: 400;
+         box-sizing: border-box;
+         z-index: 100;
+       }
+       
+       .acc-kontainer input{
+         display: none;
+       }
+       
+       .acc-kontainer label:before {
+         font-family: 'FontAwesome';
+         content: '\f067';
+         font-weight: bolder;
+         float: right;
+       }
+       
+       .acc-kontainer input:checked+label {
+         background-color: rgba(185, 67, 67);
+       }
+       
+       .acc-kontainer input:checked+label:before {
+         font-family: 'FontAwesome';
+         content: '\f00d';
+         transition: 0.5s;
+       }
+       
+       .acc-kontainer input:checked~.acc-body {
+         height: auto;
+         color: #000000;
+         font-size: 16px;
+         padding: 20px;
+         transition: 0.5s;
+       }
+
+  /* Estilização da aba/tab */
+  .senai3tab {
+    background: rgb(172, 74, 74);
+    min-height: 50vh;
+    box-sizing: border-box;
+    padding: 2vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    line-height: 1.5;
+    max-width: 60rem;
+    margin: 0 auto;
+    font-size: 110%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .senai3-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    padding: 40px 10px;
+  }
+  
+  .senai3-tabs label {
+    order: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    margin-right: 0.2rem;
+    cursor: pointer;
+    background-color: rgb(197, 191, 191);
+    font-weight: bold;
+    transition: background ease 0.3s;
+  }
+  
+  .senai3-tabs .senai3-tab {
+    order: 9;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    display: none;
+    padding: 20px;
+    background: #ffff;
+    box-shadow: -10px 10px 0px 0px black;
+  }
+  
+  
+  .senai3-tabs input[type="radio"] {
+    display: none;
+  }
+  
+  .senai3-tabs input[type="radio"]:checked+label {
+    background: #fff;
+  }
+  
+  .senai3-tabs input[type="radio"]:checked+label+.senai3-tab {
+    display: block;
+  }
+  
+  @media (max-width: 465px) {
+    .senai3-tabs .senai3-tab,
+    .senai3-tabs label {
+      order: initial;
+    }
+    .senai3-tabs label {
+      width: 100%;
+      margin-left: 50px;
+    }
+  }
+
+  @import url('https://fonts.googleapis.com/css?family=Arimo:400,700&display=swap');
+body{
+  background:#ffffff;
+  font-family: 'Arimo', sans-serif;
+}
+h2{
+  color:#000;
+  text-align:center;
+  font-size:2em;
+}
+.warpper{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tab{
+  cursor: pointer;
+  padding:10px 20px;
+  margin:0px 2px;
+  background:#000;
+  display:inline-block;
+  color:#fff;
+  border-radius:3px 3px 0px 0px;
+  box-shadow: 0 0.5rem 0.8rem #00000080;
+}
+.panels{
+  background:#fffffff6;
+  box-shadow: 0 2rem 2rem #00000080;
+  min-height:200px;
+  width:100%;
+  max-width:500px;
+  border-radius:3px;
+  overflow:hidden;
+  padding:20px;  
+}
+.panel{
+  display:none;
+  animation: fadein .8s;
+}
+@keyframes fadein {
+    from {
+        opacity:0;
+    }
+    to {
+        opacity:1;
+    }
+}
+.panel-title{
+  font-size:1.5em;
+  font-weight:bold
+}
+.radio{
+  display:none;
+}
+#one:checked ~ .panels #one-panel,
+#two:checked ~ .panels #two-panel,
+#three:checked ~ .panels #three-panel{
+  display:block
+}
+#one:checked ~ .tabs #one-tab,
+#two:checked ~ .tabs #two-tab,
+#three:checked ~ .tabs #three-tab{
+  background:#fffffff6;
+  color:#000;
+  border-top: 3px solid #000;
+}
+
+  /*estilização parallax*/
+  
+  /* Estilização Card */
+  
+  /* Estilização Modals */
+  
+  /* Estilização Lightbox */
+  
+  /* timeline */
+  
+  /* Estilização flip cards*/

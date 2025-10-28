@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elementos Visuais com HTML/CSS</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+  <!-- Barra de navegação fixa -->
+  <!-- Menu com submenus -->
+  <nav class="main-menu">
+    <ul>
+      <li>
+        <a href="#">Elementos de Navegação</a>
+        <ul class="submenu">
+          <li><a href="#accordion">Accordion</a></li>
+          <li><a href="#tabs">Abas</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Exibição dinâmica</a>
+        <ul class="submenu">
+          <li><a href="#lightbox">Lightbox</a></li>
+          <li><a href="#flip-card">FlipCards</a></li>
+          <li><a href="#carousel">Carrossel</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Animação e Efeitos</a>
+        <ul class="submenu">
+          <li><a href="#parallax">Parallax Scrolling</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Interação</a>
+        <ul class="submenu">
+          <li><a href="#modals">Modals/Popups</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de UI</a>
+        <ul class="submenu">
+          <li><a href="#cards">Cards</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Elementos Visuais Interativos com HTML/CSS</h1>
+    <p>Explore cada seção para ver diferentes componentes visuais implementados com HTML e CSS.</p>
+  </header>
+
+  <!-- Seção Carrossel -->
+  <section id="carousel">
+    <h2>Carrossel</h2>
+      <!-- Implemente o carrossel aqui -->
+  </section>
+
+  <!-- Seção Acorddion -->
+  <section id="accordion">
+    <h2>Accordion</h2>
+      <!-- Implemente o accordion aqui -->
+      <section id="acordion1">
+        <div class="basico">
+            <details class="basic-accordion">
+                <summary>Elementos  </summary>
+                <p> Bom dia rapaziada </p>
+       </div>
+            </details>
+    </section> 
+    <html>
+        <head>
+          <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+        </head>
+      <body>
+        <h1>Pure HTML+CSS Accordion (Without Javascript)</h1>
+        <div class="acc-kontainer">          
+           <div>
+             <input type="radio" name="acc" id="acc1" checked>
+             <label for="acc1"><i class="fa fa-map-marker"></i> My name?</label>
+             <div class="acc-body">
+                Hi, You can call me Dandi.
+             </div>
+            </div>
+           <div>
+              <input type="radio" name="acc" id="acc2">
+              <label for="acc2"><i class="fa fa-heart"></i> What am I interesting for?</label>
+              <div class="acc-body">
+                All the thing about Technology! Informatic technology especially.
+              </div>
+            </div>
+           <div>
+              <input type="radio" name="acc" id="acc3">
+              <label for="acc3"><i class="fa fa-music"></i> What is my hobby?</label>
+              <div class="acc-body">
+                i love music <i class="fa fa-headphones"></i>, watching movie <i class="fa fa-film"></i>, Designing maybe <i class="fa fa-code"></i>
+              </div>
+             </div>
+        </div>
+      </body>
+      </html>
+  </section>
+  <!--Meu accordion-->
+  
+
+  <!-- Seção Tabs -->
+  <section id="tabs">
+    <h2>Tabs (Abas)</h2>
+      <!-- Implemente a Aba aqui -->
+       <section class="senai3tab">
+
+        <div class="senai3-tabs">
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabone" checked="checked">
+
+        <label for="senai3-tabone">First Tab</label>
+
+            <div class="senai3-tab">
+                <h1>First Tab Content</h1>
+                <p>
+                    To com dor nas costas
+                
+                </p>
+            </div>
+
+            <input type="radio" name="senai3-tabs" id="senai3-tabtwo"> 
+
+            <label for="senai3-tabtwo">Second Tab</label>
+
+            <div class="senai3-tab">
+                <h1>Second Tab Content</h1>
+                <p>
+                To com fome
+                </p>
+            </div>
+
+            <input type="radio" name="senai3-tabs" id="senai3-tabthree"> 
+
+            <label for="senai3-tabthree">Third Tab</label>
+
+                <div class="senai3-tab">
+                    <h1>Third Tab Content</h1>
+                    <p>
+                     Quero minha cama   
+                    </p>
+                </div>
+             </div>
+       </section>
+       <h2>Tabela nova</h2>
+       <div class="warpper">
+         <input class="radio" id="one" name="group" type="radio" checked>
+         <input class="radio" id="two" name="group" type="radio">
+         <input class="radio" id="three" name="group" type="radio">
+         <div class="tabs">
+         <label class="tab" id="one-tab" for="one">Sono</label>
+         <label class="tab" id="two-tab" for="two">Sonhos</label>
+         <label class="tab" id="three-tab" for="three">Bem-estar</label>
+           </div>
+         <div class="panels">
+         <div class="panel" id="one-panel">
+           <div class="panel-title">O que é o sono?</div>
+           <p>O sono é um estado natural e essencial para a saúde, caracterizado por um relaxamento físico e diminuição da consciência</p>
+         </div>
+         <div class="panel" id="two-panel">
+           <div class="panel-title">O que seria os sonhos?</div>
+           <p>Sonhos são experiências mentais que ocorrem durante o sono, especialmente na fase REM, e envolvem imagens, pensamentos e emoções. A ciência os considera um subproduto da atividade cerebral que pode processar memórias e emoções, enquanto a psicanálise os vê como um acesso ao inconsciente, expressando desejos e medos ocultos.</p>
+         </div>
+         <div class="panel" id="three-panel">
+           <div class="panel-title">Bem-estar</div>
+           <p>Bem-estar é um estado de satisfação física, mental e social que envolve harmonia consigo mesmo e com o ambiente.</p>
+         </div>
+         </div>
+       </div>
+       
+  </section>
+
+  <!-- Seção Parallax -->
+  <section id="parallax">
+    <h2>Efeito Parallax</h2>
+      <!-- Implemente o parallax aqui -->
+  </section>
+
+  <!-- Seção Cards -->
+  <section id="cards">
+    <h2>Cards</h2>
+      <!-- Implemente o cards aqui -->
+  </section>
+
+   <!-- Seção Modals -->
+   <section id="modals">
+    <h2>Modals/Pop-Ups</h2>
+      <!-- Implemente o Modals aqui -->
+  </section>
+
+  <!-- Seção Galeria com Lightbox -->
+  <section id="lightbox">
+    <h2>Galeria de Imagens com Lightbox</h2>
+      <!-- Implemente a galeria aqui -->
+  </section>
+
+
+   <!-- Seção Timeline -->
+   <section id="timeline">
+    <h2>Timeline</h2>
+      <!-- Implemente a timeline aqui -->
+    </section>
+
+
+  <!-- Seção Flip Cards -->
+  <section id="flip-card">
+    <h2>Flip Cards</h2>
+      <!-- Implemente a timeline aqui -->
+  </section>
+
+  <footer>
+    <p>© 2025 - Elementos Visuais com HTML e CSS</p>
+    <p>Professora Andreza Quintas</p>
+  </footer>
+
+</body>
+</html>
