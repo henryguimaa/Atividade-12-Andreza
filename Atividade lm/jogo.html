@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo do Ramon - RPG</title>
+  <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+  <!-- Tela de Menu Principal -->
+  <div id="menu" class="tela">
+    <h1 class="pixel">JOGO DO RAMON</h1>
+    <button class="pixel" onclick="abrirHistoria()">Jogar</button>
+  </div>
+
+  <!-- Tela de História -->
+  <div id="historia" class="tela" style="display:none;">
+    <div class="pixel historia-texto">
+      <p>
+        Em um mundo com poderes e mágias, chamado Dounia, você terá a missão de ajudar esse mundo de problemas que estão por vir.<br><br>
+        Você, caro cavaleiro, tem uma missão muito importante. Dounia precisa de sua ajuda!
+      </p>
+      <button class="pixel" onclick="abrirCustomizacao()">Avançar</button>
+    </div>
+  </div>
+
+  <!-- Tela de Customização -->
+  <div id="customizacao" class="tela" style="display:none;">
+    <h2 class="pixel">Customização do Personagem</h2>
+    <div class="customizacao-container">
+      <label class="pixel">Nome: 
+        <input type="text" id="nomePersonagem" placeholder="Digite seu nome">
+      </label><br>
+      
+      <label class="pixel">Boneco:
+        <select id="boneco">
+          <option>Boneco 1</option>
+          <option>Boneco 2</option>
+          <option>Boneco 3</option>
+          <option>Boneco 4</option>
+        </select>
+      </label><br>
+      
+      <label class="pixel">Raça:
+        <select id="raca">
+          <option>Humano</option>
+          <option>Demonio</option>
+          <option>Hibrido</option>
+          <option>Elfo</option>
+          <option>Anjo</option>
+          <option>Oni</option>
+        </select>
+      </label><br>
+      
+      <label class="pixel">Classe:
+        <select id="classe">
+          <option>Paladino</option>
+          <option>Grappler</option>
+          <option>Cavaleiro</option>
+          <option>Mago</option>
+        </select>
+      </label><br>
+      
+      <button class="pixel" onclick="iniciarJogo()">Começar Aventura</button>
+    </div>
+  </div>
+
+  <!-- Tela do Mapa -->
+  <div id="mapa" class="tela" style="display:none;">
+    <h2 class="pixel">Vilarejo de Lúmen</h2>
+    <div id="gameArea">
+      <canvas id="mapCanvas" width="640" height="480"></canvas>
+    </div>
+    <div class="controles">
+      <p class="pixel info-texto">Use as setas do teclado para mover</p>
+      <p class="pixel info-texto" id="playerInfo"></p>
+    </div>
+    <div class="botoes-controle">
+      <button class="pixel btn-pequeno" onclick="abrirInventario()">Inventário</button>
+      <button class="pixel btn-pequeno" onclick="voltarMenu()">Menu Principal</button>
+    </div>
+  </div>
+
+  <!-- Tela de Inventário -->
+  <div id="inventario" class="tela" style="display:none;">
+    <h2 class="pixel">Inventário</h2>
+    <div class="inventario-container">
+      <div id="inventarioItens" class="pixel"></div>
+      <button class="pixel" onclick="voltarMapa()">Voltar ao Mapa</button>
+    </div>
+  </div>
+
+  <!-- Modal de Interação -->
+  <div id="modalInteracao" class="modal" style="display:none;">
+    <div class="modal-conteudo pixel">
+      <h3 id="modalTitulo"></h3>
+      <p id="modalTexto"></p>
+      <button class="pixel" onclick="fecharModal()">Fechar</button>
+    </div>
+  </div>
+
+  <script src="jogo.js"></script>
+</body>
+</html>
